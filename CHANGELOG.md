@@ -1,5 +1,16 @@
 # Course Offerings Changelog
 
+## 2026-12-01 23:36 +0300 - 2026-2027 Fall (20261)
+
+3 departments: +1 added, -0 removed, 3 changed
+
+### CE
+- Changed (2): CE 383, CE 388
+### IE
+- Changed (1): IE 590
+### PES
+- Added (1): PES 810
+
 ## 2026-11-30 16:05 +0300 - 2026-2027 Fall (20261)
 
 1 departments: +0 added, -0 removed, 1 changed

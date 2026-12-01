@@ -16489,7 +16489,7 @@
       "name": "STRUCTURAL ANALYSIS",
       "sections": {
         "1": {
-          "instructor": "AFŞİN SARITAŞ",
+          "instructor": "CEM TOPKAYA",
           "schedule": {
             "0": "TH8",
             "7": "TH8",
@@ -16507,7 +16507,7 @@
           }
         },
         "3": {
-          "instructor": "AFŞİN SARITAŞ",
+          "instructor": "ÖZGÜR KURÇ",
           "schedule": {
             "2": "TH4",
             "4": "TH1",
@@ -16536,15 +16536,6 @@
             "8": "TH2",
             "17": "DR1",
             "24": "DR1"
-          }
-        },
-        "3": {
-          "instructor": "ÖZGÜR KURÇ",
-          "schedule": {
-            "1": "TH5",
-            "8": "TH5",
-            "17": "CES23",
-            "24": "CES23"
           }
         }
       }
@@ -54183,7 +54174,7 @@
       "name": "GRADUATE SEMINAR",
       "sections": {
         "1": {
-          "instructor": "MERAL AZİZOĞLU",
+          "instructor": "ZEHRANAZ VAROL",
           "schedule": {
             "53": "IE03",
             "60": "IE03"
@@ -71699,6 +71690,15 @@
             "16": "EFA-35",
             "23": "EFA-35"
           }
+        }
+      }
+    },
+    "PES 810": {
+      "name": "SPECIAL STUDIES",
+      "sections": {
+        "1": {
+          "instructor": "DONGKYU NA",
+          "schedule": {}
         }
       }
     },
