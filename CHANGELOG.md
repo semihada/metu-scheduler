@@ -1,5 +1,12 @@
 # Course Offerings Changelog
 
+## 2026-12-03 04:47 +0300 - 2026-2027 Fall (20261)
+
+1 departments: +0 added, -0 removed, 1 changed
+
+### MSE
+- Changed (1): MSE 431
+
 ## 2026-12-01 23:36 +0300 - 2026-2027 Fall (20261)
 
 3 departments: +1 added, -0 removed, 3 changed
