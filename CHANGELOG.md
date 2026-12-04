@@ -1,5 +1,18 @@
 # Course Offerings Changelog
 
+## 2026-12-04 07:02 +0300 - 2026-2027 Fall (20261)
+
+4 departments: +0 added, -0 removed, 5 changed
+
+### ARCH
+- Changed (1): ARCH 500
+### CONS
+- Changed (1): CONS 511
+### ENG
+- Changed (2): ENG 101, ENG 215
+### PHYS
+- Changed (1): PHYS 500
+
 ## 2026-12-03 04:47 +0300 - 2026-2027 Fall (20261)
 
 1 departments: +0 added, -0 removed, 1 changed
