@@ -1,5 +1,16 @@
 # Course Offerings Changelog
 
+## 2026-12-05 14:38 +0300 - 2026-2027 Fall (20261)
+
+3 departments: +0 added, -0 removed, 3 changed
+
+### GEOE
+- Changed (1): GEOE 447
+### ME
+- Changed (1): ME 600
+### PSY
+- Changed (1): PSY 8005
+
 ## 2026-12-04 07:02 +0300 - 2026-2027 Fall (20261)
 
 4 departments: +0 added, -0 removed, 5 changed

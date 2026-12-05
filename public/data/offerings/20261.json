@@ -48169,10 +48169,10 @@
         "1": {
           "instructor": "ÇAĞIL KOLAT",
           "schedule": {
-            "39": "GR302",
-            "46": "GR302",
-            "53": "GR302",
-            "60": "GR302"
+            "39": "GR-224",
+            "46": "GR-224",
+            "53": "GR-224",
+            "60": "GR-224"
           }
         }
       }
@@ -62739,6 +62739,18 @@
         },
         "82": {
           "instructor": "STAFF",
+          "schedule": {}
+        },
+        "83": {
+          "instructor": "MEHMET EFE TİRYAKİ",
+          "schedule": {}
+        },
+        "84": {
+          "instructor": "NEFİZE SHABAN ALAN",
+          "schedule": {}
+        },
+        "85": {
+          "instructor": "HAKAN ERTÜRK",
           "schedule": {}
         }
       }
@@ -78061,7 +78073,11 @@
       "sections": {
         "1": {
           "instructor": "NURAY SAKALLI",
-          "schedule": {}
+          "schedule": {
+            "32": "B07",
+            "39": "B07",
+            "46": "B07"
+          }
         }
       }
     },
