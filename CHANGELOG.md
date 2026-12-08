@@ -1,5 +1,14 @@
 # Course Offerings Changelog
 
+## 2026-12-08 17:05 +0300 - 2026-2027 Fall (20261)
+
+2 departments: +1 added, -0 removed, 1 changed
+
+### EDS
+- Changed (1): EDS 5549
+### ME
+- Added (1): ME 985
+
 ## 2026-12-05 14:38 +0300 - 2026-2027 Fall (20261)
 
 3 departments: +0 added, -0 removed, 3 changed

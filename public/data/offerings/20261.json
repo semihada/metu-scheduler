@@ -33392,9 +33392,9 @@
         "1": {
           "instructor": "MERVE ZAYİM KURTAY",
           "schedule": {
-            "36": "EFD-206",
-            "43": "EFD-206",
-            "50": "EFD-206"
+            "36": "EFA-32",
+            "43": "EFA-32",
+            "50": "EFA-32"
           }
         }
       }
@@ -64079,6 +64079,15 @@
       "sections": {
         "1": {
           "instructor": "STAFF",
+          "schedule": {}
+        }
+      }
+    },
+    "ME 985": {
+      "name": "ADVANCED STUDIES",
+      "sections": {
+        "1": {
+          "instructor": "HAKAN ERTÜRK",
           "schedule": {}
         }
       }
