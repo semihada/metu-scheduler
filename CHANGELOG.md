@@ -1,5 +1,16 @@
 # Course Offerings Changelog
 
+## 2026-12-09 19:05 +0300 - 2026-2027 Fall (20261)
+
+3 departments: +0 added, -0 removed, 4 changed
+
+### BASE
+- Changed (1): BASE 401
+### ENGP
+- Changed (1): ENGP 31
+### PHYS
+- Changed (2): PHYS 105, PHYS 400
+
 ## 2026-12-08 17:05 +0300 - 2026-2027 Fall (20261)
 
 2 departments: +1 added, -0 removed, 1 changed
