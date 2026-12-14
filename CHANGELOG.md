@@ -1,5 +1,12 @@
 # Course Offerings Changelog
 
+## 2026-12-14 21:43 +0300 - 2026-2027 Fall (20261)
+
+1 departments: +0 added, -0 removed, 1 changed
+
+### EUS
+- Changed (1): EUS 599
+
 ## 2026-12-09 19:05 +0300 - 2026-2027 Fall (20261)
 
 3 departments: +0 added, -0 removed, 4 changed
