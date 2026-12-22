@@ -1,5 +1,12 @@
 # Course Offerings Changelog
 
+## 2026-12-22 12:58 +0300 - 2026-2027 Fall (20261)
+
+1 departments: +0 added, -0 removed, 1 changed
+
+### EDS
+- Changed (1): EDS 220
+
 ## 2026-12-14 21:43 +0300 - 2026-2027 Fall (20261)
 
 1 departments: +0 added, -0 removed, 1 changed
