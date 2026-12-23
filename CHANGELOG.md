@@ -1,5 +1,12 @@
 # Course Offerings Changelog
 
+## 2026-12-23 12:42 +0300 - 2026-2027 Fall (20261)
+
+1 departments: +1 added, -0 removed, 0 changed
+
+### GENE
+- Added (1): GENE 745
+
 ## 2026-12-22 12:58 +0300 - 2026-2027 Fall (20261)
 
 1 departments: +0 added, -0 removed, 1 changed
